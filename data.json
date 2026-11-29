@@ -2,9 +2,9 @@
  "meta": {
   "brand": "Precious Jewellery Designs",
   "timezone": "Asia/Singapore",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source": "Metricool",
-  "pulled_at": "2026-11-29T18:10:00+08:00",
+  "pulled_at": "2026-11-30T00:09:00+08:00",
   "data_url": "",
   "youtube_source": "Windsor.ai"
  },
@@ -363,7 +363,7 @@
    "date": "2026-11-23",
    "platform": "tiktok",
    "followers_total": 11,
-   "views": 399,
+   "views": 401,
    "likes": 13,
    "comments": 0,
    "shares": 2,
@@ -435,7 +435,7 @@
    "date": "2026-11-25",
    "platform": "tiktok",
    "followers_total": null,
-   "views": 743,
+   "views": 747,
    "likes": 42,
    "comments": 1,
    "shares": 2,
@@ -471,7 +471,7 @@
    "date": "2026-11-26",
    "platform": "tiktok",
    "followers_total": 13,
-   "views": 382,
+   "views": 383,
    "likes": 5,
    "comments": 0,
    "shares": 1,
@@ -507,8 +507,8 @@
    "date": "2026-11-27",
    "platform": "tiktok",
    "followers_total": 13,
-   "views": 216,
-   "likes": 5,
+   "views": 288,
+   "likes": 7,
    "comments": 0,
    "shares": 0,
    "followers_gained": 0,
@@ -529,6 +529,18 @@
   },
   {
    "date": "2026-11-28",
+   "platform": "tiktok",
+   "followers_total": 13,
+   "views": 352,
+   "likes": 10,
+   "comments": 0,
+   "shares": 3,
+   "followers_gained": 0,
+   "followers_lost": 0,
+   "saves": 0
+  },
+  {
+   "date": "2026-11-28",
    "platform": "youtube",
    "views": 0,
    "likes": 0,
@@ -541,6 +553,18 @@
   },
   {
    "date": "2026-11-29",
+   "platform": "youtube",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "followers_gained": 0,
+   "followers_lost": 0,
+   "saves": 0,
+   "followers_total": 9
+  },
+  {
+   "date": "2026-11-30",
    "platform": "youtube",
    "views": 0,
    "likes": 0,
@@ -577,7 +601,12 @@
    "error": null,
    "post_url": "https://www.tiktok.com/@ptc.sg/video/7713209083834273031",
    "media": "https://static.metricool.com/planner/202611/8247679-file-6186917504465612362.mp4",
-   "metrics": null
+   "metrics": {
+    "views": 352,
+    "likes": 10,
+    "comments": 0,
+    "shares": 3
+   }
   },
   {
    "id": "445424308-youtube",
@@ -591,8 +620,8 @@
    "post_url": "https://www.youtube.com/shorts/LH9imY900Xs",
    "media": "https://static.metricool.com/planner/202611/8247679-file-10508342512016486889.mp4",
    "metrics": {
-    "views": 29,
-    "likes": 0,
+    "views": 42,
+    "likes": 2,
     "comments": 0,
     "shares": null
    }
@@ -627,8 +656,8 @@
    "post_url": "https://www.tiktok.com/@ptc.sg/video/7712751079917620500",
    "media": "https://static.metricool.com/planner/202611/8247679-file-3670400790545059082.mp4",
    "metrics": {
-    "views": 216,
-    "likes": 5,
+    "views": 288,
+    "likes": 7,
     "comments": 0,
     "shares": 0
    }
@@ -645,7 +674,7 @@
    "post_url": "https://www.youtube.com/shorts/HEJN6qeXgIk",
    "media": "https://static.metricool.com/planner/202611/8247679-file-2704642240938474955.mp4",
    "metrics": {
-    "views": 110,
+    "views": 112,
     "likes": 3,
     "comments": 0,
     "shares": null
@@ -681,7 +710,7 @@
    "post_url": "https://www.tiktok.com/@ptc.sg/video/7712419696494136596",
    "media": "https://static.metricool.com/planner/202611/8247679-file-11428670039242394335.mp4",
    "metrics": {
-    "views": 382,
+    "views": 383,
     "likes": 5,
     "comments": 0,
     "shares": 1
@@ -699,8 +728,8 @@
    "post_url": "https://www.youtube.com/shorts/m9WySEU9D2o",
    "media": "https://static.metricool.com/planner/202611/8247679-file-9295986310786509901.mp4",
    "metrics": {
-    "views": 46,
-    "likes": 0,
+    "views": 47,
+    "likes": 1,
     "comments": 0,
     "shares": 0
    }
@@ -735,7 +764,7 @@
    "post_url": "https://www.tiktok.com/@ptc.sg/video/7712009692406353153",
    "media": "https://static.metricool.com/planner/202611/8247679-file-15895185945668755199.mp4",
    "metrics": {
-    "views": 361,
+    "views": 363,
     "likes": 20,
     "comments": 0,
     "shares": 1
@@ -753,7 +782,7 @@
    "post_url": "https://www.youtube.com/shorts/yswePmy1t9o",
    "media": "https://static.metricool.com/planner/202611/8247679-file-14522259418541003857.mp4",
    "metrics": {
-    "views": 512,
+    "views": 513,
     "likes": 15,
     "comments": 0,
     "shares": 1
@@ -789,7 +818,7 @@
    "post_url": "https://www.tiktok.com/@ptc.sg/video/7711926432980618517",
    "media": "https://static.metricool.com/planner/202611/8247679-file-7684431048995777046.mp4",
    "metrics": {
-    "views": 382,
+    "views": 384,
     "likes": 22,
     "comments": 1,
     "shares": 1
@@ -807,8 +836,8 @@
    "post_url": "https://www.youtube.com/shorts/2EaMN62nqH8",
    "media": "https://static.metricool.com/planner/202611/8247679-file-11911696167300542856.mp4",
    "metrics": {
-    "views": 304,
-    "likes": 6,
+    "views": 306,
+    "likes": 7,
     "comments": 0,
     "shares": 1
    }
@@ -843,7 +872,7 @@
    "post_url": "https://www.tiktok.com/@ptc.sg/video/7711266736175107336",
    "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4",
    "metrics": {
-    "views": 399,
+    "views": 401,
     "likes": 13,
     "comments": 0,
     "shares": 2
@@ -887,7 +916,7 @@
    "post_url": "https://www.youtube.com/shorts/_F0h9Cy6pSA",
    "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4",
    "metrics": {
-    "views": 189,
+    "views": 190,
     "likes": 6,
     "comments": 0,
     "shares": 1
@@ -896,31 +925,14 @@
  ],
  "posts": [
   {
-   "key": "7713209083834273031",
-   "platform": "tiktok",
-   "published": "2026-11-28T21:10:00+08:00",
-   "title": "Jewellery for Generations ✨",
-   "url": "https://www.tiktok.com/@ptc.sg/video/7713209083834273031",
-   "thumb": null,
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "shares": null,
-   "saves": null,
-   "watch_seconds": null,
-   "avg_watch_seconds": null,
-   "completion_rate": null,
-   "media": "https://static.metricool.com/planner/202611/8247679-file-6186917504465612362.mp4"
-  },
-  {
    "key": "LH9imY900Xs",
    "platform": "youtube",
    "published": "2026-11-28T13:10:50Z",
    "title": "Generations Story ✨ | Precious Jewellery Designs",
    "url": "https://www.youtube.com/watch?v=LH9imY900Xs",
    "thumb": "https://i.ytimg.com/vi/LH9imY900Xs/hqdefault.jpg",
-   "views": 29,
-   "likes": 1,
+   "views": 42,
+   "likes": 2,
    "comments": 0,
    "shares": null,
    "saves": null,
@@ -928,6 +940,23 @@
    "avg_watch_seconds": null,
    "completion_rate": null,
    "media": "https://static.metricool.com/planner/202611/8247679-file-10508342512016486889.mp4"
+  },
+  {
+   "key": "7713209083834273031",
+   "platform": "tiktok",
+   "published": "2026-11-28T13:10:35Z",
+   "title": "Jewellery for Generations ✨",
+   "url": "https://www.tiktok.com/@ptc.sg/video/7713209083834273031",
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oApKfogIEODECpXFthBTYr0L572B9vA2EOtCfr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=671a1892&x-expires=1796047200&x-signature=46Kcz34GM6H9C%2BcZBGy%2BbtOo6zE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+   "views": 352,
+   "likes": 10,
+   "comments": 0,
+   "shares": 3,
+   "saves": null,
+   "watch_seconds": 1102.0,
+   "avg_watch_seconds": 3.13,
+   "completion_rate": 0.00010700000450015068,
+   "media": "https://static.metricool.com/planner/202611/8247679-file-6186917504465612362.mp4"
   },
   {
    "key": "DgPJyzVhDSS",
@@ -953,7 +982,7 @@
    "title": "Heart Ring in Gold ✨ | Precious Jewellery Designs",
    "url": "https://www.youtube.com/watch?v=HEJN6qeXgIk",
    "thumb": "https://i.ytimg.com/vi/HEJN6qeXgIk/hqdefault.jpg",
-   "views": 110,
+   "views": 112,
    "likes": 3,
    "comments": 0,
    "shares": null,
@@ -969,15 +998,15 @@
    "published": "2026-11-27T07:33:17Z",
    "title": "Heart Ring in Gold 💛",
    "url": "https://www.tiktok.com/@ptc.sg/video/7712751079917620500",
-   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oE4sDe2IfnYJTJJgVMtkDIBkMSefQANJMuDIel~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=d2b15d16&x-expires=1795906800&x-signature=WnLoJQsbTw1OKe4RNl0gjf8mLUk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-   "views": 216,
-   "likes": 5,
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oE4sDe2IfnYJTJJgVMtkDIBkMSefQANJMuDIel~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=c2f0a3f1&x-expires=1796047200&x-signature=p6CIHXNjhP9PnweBiVxFspGNbD0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+   "views": 288,
+   "likes": 7,
    "comments": 0,
    "shares": 0,
    "saves": null,
-   "watch_seconds": 623.0,
-   "avg_watch_seconds": 2.88,
-   "completion_rate": 0.00016200000420212745,
+   "watch_seconds": 885.0,
+   "avg_watch_seconds": 3.07,
+   "completion_rate": 0.00014499999582767486,
    "media": "https://static.metricool.com/planner/202611/8247679-file-3670400790545059082.mp4"
   },
   {
@@ -1004,8 +1033,8 @@
    "title": "Pear Drop Pendant ✨ | Precious Jewellery Designs",
    "url": "https://www.youtube.com/watch?v=m9WySEU9D2o",
    "thumb": "https://i.ytimg.com/vi/m9WySEU9D2o/hqdefault.jpg",
-   "views": 46,
-   "likes": 0,
+   "views": 47,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": null,
@@ -1020,14 +1049,14 @@
    "published": "2026-11-26T10:07:20Z",
    "title": "Pear Drop Pendant 💧",
    "url": "https://www.tiktok.com/@ptc.sg/video/7712419696494136596",
-   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/o41xMAiIEAwa3GwPFBiqIIAFhOE6sXCABAgfA9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=0c612759&x-expires=1795906800&x-signature=yXoQShDa0%2FdAbGuCvCjXB1PBDAk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-   "views": 382,
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/o41xMAiIEAwa3GwPFBiqIIAFhOE6sXCABAgfA9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=188c9388&x-expires=1796047200&x-signature=dFSeWcK2dzgKo7GR4AaaFeNs4D0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+   "views": 383,
    "likes": 5,
    "comments": 0,
    "shares": 1,
    "saves": null,
-   "watch_seconds": 1122.0,
-   "avg_watch_seconds": 2.94,
+   "watch_seconds": 1123.0,
+   "avg_watch_seconds": 2.93,
    "completion_rate": 0.0001769999973475933,
    "media": "https://static.metricool.com/planner/202611/8247679-file-11428670039242394335.mp4"
   },
@@ -1072,7 +1101,7 @@
    "title": "Blue Flower Ring ✨ | Precious Jewellery Designs",
    "url": "https://www.youtube.com/watch?v=yswePmy1t9o",
    "thumb": "https://i.ytimg.com/vi/yswePmy1t9o/hqdefault.jpg",
-   "views": 512,
+   "views": 513,
    "likes": 15,
    "comments": 0,
    "shares": 1,
@@ -1088,15 +1117,15 @@
    "published": "2026-11-25T07:36:16Z",
    "title": "Blue Flower Ring 💙",
    "url": "https://www.tiktok.com/@ptc.sg/video/7712009692406353153",
-   "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/okQDWDC3hFzRfGOvLifGDCnSEgkfNDSIWAfF7H~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=d8b0133a&x-expires=1795906800&x-signature=g02FfnKQkvpFCPF5NxJtdZkR7C8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-   "views": 361,
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/okQDWDC3hFzRfGOvLifGDCnSEgkfNDSIWAfF7H~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=d0716175&x-expires=1796047200&x-signature=JyKqB111MzXYcpV6Ofq%2BBcK07Nk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+   "views": 363,
    "likes": 20,
    "comments": 0,
    "shares": 1,
    "saves": null,
-   "watch_seconds": 1156.0,
-   "avg_watch_seconds": 3.2,
-   "completion_rate": 0.0002070000022649765,
+   "watch_seconds": 1158.0,
+   "avg_watch_seconds": 3.19,
+   "completion_rate": 0.00020600000396370888,
    "media": "https://static.metricool.com/planner/202611/8247679-file-15895185945668755199.mp4"
   },
   {
@@ -1106,8 +1135,8 @@
    "title": "Leaf Halo Ring ✨ | Precious Jewellery Designs",
    "url": "https://www.youtube.com/watch?v=2EaMN62nqH8",
    "thumb": "https://i.ytimg.com/vi/2EaMN62nqH8/hqdefault.jpg",
-   "views": 304,
-   "likes": 6,
+   "views": 306,
+   "likes": 7,
    "comments": 0,
    "shares": 1,
    "saves": null,
@@ -1122,15 +1151,15 @@
    "published": "2026-11-25T02:13:16Z",
    "title": "Leaf Halo Ring ✨",
    "url": "https://www.tiktok.com/@ptc.sg/video/7711926432980618517",
-   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/ogIvAfkMGgA9DoIQCLnEE8BUiBBFIePArvQURQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=b1ebe050&x-expires=1795906800&x-signature=XtwrKY2nWuBz9Y9XMpH9HQR7uqg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-   "views": 382,
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/ogIvAfkMGgA9DoIQCLnEE8BUiBBFIePArvQURQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=2bf47c75&x-expires=1796047200&x-signature=fYVPHTWJGFiDpKTtJ2mas%2FSPH1Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+   "views": 384,
    "likes": 22,
    "comments": 1,
    "shares": 1,
    "saves": null,
-   "watch_seconds": 1455.0,
-   "avg_watch_seconds": 3.81,
-   "completion_rate": 0.00027200000360608103,
+   "watch_seconds": 1459.0,
+   "avg_watch_seconds": 3.8,
+   "completion_rate": 0.00027100000530481337,
    "media": "https://static.metricool.com/planner/202611/8247679-file-7684431048995777046.mp4"
   },
   {
@@ -1156,15 +1185,15 @@
    "published": "2026-11-23T07:33:17Z",
    "title": "Floral Vine Ring 🌿",
    "url": "https://www.tiktok.com/@ptc.sg/video/7711266736175107336",
-   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/o0rNcCD9gBsEfEi9zB6IcEaAyAvBgqfk6Y7Bik~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=d3168be9&x-expires=1795906800&x-signature=n1qGvH6DxYc96vwCbQW0eaOf5%2Bs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
-   "views": 399,
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/o0rNcCD9gBsEfEi9zB6IcEaAyAvBgqfk6Y7Bik~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=10cf04a1&x-expires=1796047200&x-signature=Z8H9g78S2ozXbKJk4nTfKegPhGw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+   "views": 401,
    "likes": 13,
    "comments": 0,
    "shares": 2,
    "saves": null,
-   "watch_seconds": 1275.0,
-   "avg_watch_seconds": 3.2,
-   "completion_rate": 0.00021999999880790712,
+   "watch_seconds": 1281.0,
+   "avg_watch_seconds": 3.19,
+   "completion_rate": 0.00021900000050663947,
    "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4"
   },
   {
@@ -1174,7 +1203,7 @@
    "title": "Floral Vine Ring 🌿 | Precious Jewellery Designs",
    "url": "https://www.youtube.com/watch?v=_F0h9Cy6pSA",
    "thumb": "https://i.ytimg.com/vi/_F0h9Cy6pSA/hqdefault.jpg",
-   "views": 189,
+   "views": 190,
    "likes": 6,
    "comments": 0,
    "shares": 1,
@@ -1293,7 +1322,7 @@
    "title": "Personalize Your Jewellery!",
    "url": "https://www.youtube.com/watch?v=EgCie-xrcGE",
    "thumb": "https://i.ytimg.com/vi/EgCie-xrcGE/hqdefault.jpg",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1310,7 +1339,7 @@
    "title": "Express yourself with Gold!",
    "url": "https://www.youtube.com/watch?v=_ad9A674n74",
    "thumb": "https://i.ytimg.com/vi/_ad9A674n74/hqdefault.jpg",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1327,7 +1356,7 @@
    "title": "Express yourself with Gold!",
    "url": "https://www.youtube.com/watch?v=vr-YpYWBy20",
    "thumb": "https://i.ytimg.com/vi/vr-YpYWBy20/hqdefault.jpg",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1344,7 +1373,7 @@
    "title": "Crafting Dreams Since 2019!",
    "url": "https://www.youtube.com/watch?v=6aax6m_sTIE",
    "thumb": "https://i.ytimg.com/vi/6aax6m_sTIE/hqdefault.jpg",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1361,7 +1390,7 @@
    "title": "Name Ring!",
    "url": "https://www.youtube.com/watch?v=CYe2G6WqIAw",
    "thumb": "https://i.ytimg.com/vi/CYe2G6WqIAw/hqdefault.jpg",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1378,7 +1407,7 @@
    "title": "Mugappu Designs II",
    "url": "https://www.youtube.com/watch?v=ZB0-hyrypJs",
    "thumb": "https://i.ytimg.com/vi/ZB0-hyrypJs/hqdefault.jpg",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1395,7 +1424,7 @@
    "title": "Express yourself with Gold!",
    "url": "https://www.youtube.com/watch?v=c_wB5PHvrvw",
    "thumb": "https://i.ytimg.com/vi/c_wB5PHvrvw/hqdefault.jpg",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1412,7 +1441,7 @@
    "title": "Name Ring!",
    "url": "https://www.youtube.com/watch?v=4bnu_Gn510I",
    "thumb": "https://i.ytimg.com/vi/4bnu_Gn510I/hqdefault.jpg",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1429,7 +1458,7 @@
    "title": "Mugappu Designs I",
    "url": "https://www.youtube.com/watch?v=R5G2EWk_Ovg",
    "thumb": "https://i.ytimg.com/vi/R5G2EWk_Ovg/hqdefault.jpg",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1446,7 +1475,7 @@
    "title": "Strike Gold with PJD!",
    "url": "https://www.youtube.com/watch?v=7X66tnTy_No",
    "thumb": "https://i.ytimg.com/vi/7X66tnTy_No/hqdefault.jpg",
-   "views": 3,
+   "views": 5,
    "likes": 2,
    "comments": 0,
    "shares": null,
@@ -1514,7 +1543,7 @@
    "title": "Star Ring!",
    "url": "https://www.youtube.com/watch?v=W4RH9Lv3tIY",
    "thumb": "https://i.ytimg.com/vi/W4RH9Lv3tIY/hqdefault.jpg",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "shares": null,
@@ -1565,7 +1594,7 @@
    "title": "Personalize Your Jewellery!",
    "url": "https://www.youtube.com/watch?v=rI-8Q_3qyQ8",
    "thumb": "https://i.ytimg.com/vi/rI-8Q_3qyQ8/hqdefault.jpg",
-   "views": 5,
+   "views": 6,
    "likes": 1,
    "comments": 0,
    "shares": null,
@@ -1582,7 +1611,7 @@
    "title": "Crafting Dreams Since 2019!",
    "url": "https://www.youtube.com/watch?v=sCJ9RXf7Lnk",
    "thumb": "https://i.ytimg.com/vi/sCJ9RXf7Lnk/hqdefault.jpg",
-   "views": 5,
+   "views": 6,
    "likes": 2,
    "comments": 0,
    "shares": null,
@@ -1599,7 +1628,7 @@
    "title": "Personalize Your Jewellery!",
    "url": "https://www.youtube.com/watch?v=M5W3XTvsHfs",
    "thumb": "https://i.ytimg.com/vi/M5W3XTvsHfs/hqdefault.jpg",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -1613,161 +1642,6 @@
  "best_times": {
   "instagram": [
    [
-    7,
-    7,
-    0
-   ],
-   [
-    7,
-    8,
-    0
-   ],
-   [
-    7,
-    9,
-    0
-   ],
-   [
-    7,
-    10,
-    0
-   ],
-   [
-    7,
-    11,
-    0
-   ],
-   [
-    7,
-    12,
-    0
-   ],
-   [
-    7,
-    13,
-    0
-   ],
-   [
-    7,
-    14,
-    0
-   ],
-   [
-    7,
-    15,
-    0
-   ],
-   [
-    7,
-    16,
-    0
-   ],
-   [
-    7,
-    17,
-    0
-   ],
-   [
-    7,
-    18,
-    0
-   ],
-   [
-    7,
-    19,
-    0
-   ],
-   [
-    7,
-    20,
-    0
-   ],
-   [
-    7,
-    21,
-    0
-   ],
-   [
-    7,
-    22,
-    0
-   ],
-   [
-    7,
-    23,
-    0
-   ],
-   [
-    7,
-    0,
-    0
-   ],
-   [
-    7,
-    1,
-    0
-   ],
-   [
-    7,
-    2,
-    0
-   ],
-   [
-    7,
-    3,
-    0
-   ],
-   [
-    7,
-    4,
-    0
-   ],
-   [
-    7,
-    5,
-    0
-   ],
-   [
-    7,
-    6,
-    0
-   ],
-   [
-    1,
-    0,
-    0
-   ],
-   [
-    1,
-    1,
-    0
-   ],
-   [
-    1,
-    2,
-    0
-   ],
-   [
-    1,
-    3,
-    0
-   ],
-   [
-    1,
-    4,
-    0
-   ],
-   [
-    1,
-    5,
-    0
-   ],
-   [
-    1,
-    6,
-    0
-   ],
-   [
     1,
     7,
     0
@@ -1850,6 +1724,41 @@
    [
     1,
     23,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    1,
+    3,
+    0
+   ],
+   [
+    1,
+    4,
+    0
+   ],
+   [
+    1,
+    5,
+    0
+   ],
+   [
+    1,
+    6,
     0
    ],
    [
@@ -2449,131 +2358,131 @@
    ],
    [
     6,
+    23,
+    0
+   ],
+   [
+    7,
+    0,
+    0
+   ],
+   [
+    7,
+    1,
+    0
+   ],
+   [
+    7,
+    2,
+    0
+   ],
+   [
+    7,
+    3,
+    0
+   ],
+   [
+    7,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    0
+   ],
+   [
+    7,
+    6,
+    0
+   ],
+   [
+    7,
+    7,
+    0
+   ],
+   [
+    7,
+    8,
+    0
+   ],
+   [
+    7,
+    9,
+    0
+   ],
+   [
+    7,
+    10,
+    0
+   ],
+   [
+    7,
+    11,
+    0
+   ],
+   [
+    7,
+    12,
+    0
+   ],
+   [
+    7,
+    13,
+    0
+   ],
+   [
+    7,
+    14,
+    0
+   ],
+   [
+    7,
+    15,
+    0
+   ],
+   [
+    7,
+    16,
+    0
+   ],
+   [
+    7,
+    17,
+    0
+   ],
+   [
+    7,
+    18,
+    0
+   ],
+   [
+    7,
+    19,
+    0
+   ],
+   [
+    7,
+    20,
+    0
+   ],
+   [
+    7,
+    21,
+    0
+   ],
+   [
+    7,
+    22,
+    0
+   ],
+   [
+    7,
     23,
     0
    ]
   ],
   "tiktok": [
-   [
-    7,
-    0,
-    130.0
-   ],
-   [
-    7,
-    1,
-    87.0
-   ],
-   [
-    7,
-    2,
-    69.0
-   ],
-   [
-    7,
-    3,
-    61.0
-   ],
-   [
-    7,
-    4,
-    35.0
-   ],
-   [
-    7,
-    5,
-    53.0
-   ],
-   [
-    7,
-    6,
-    129.0
-   ],
-   [
-    7,
-    7,
-    228.0
-   ],
-   [
-    7,
-    8,
-    337.0
-   ],
-   [
-    7,
-    9,
-    506.0
-   ],
-   [
-    7,
-    10,
-    816.0
-   ],
-   [
-    7,
-    11,
-    493.0
-   ],
-   [
-    7,
-    12,
-    720.0
-   ],
-   [
-    7,
-    13,
-    487.0
-   ],
-   [
-    7,
-    14,
-    493.0
-   ],
-   [
-    7,
-    15,
-    492.0
-   ],
-   [
-    7,
-    16,
-    595.0
-   ],
-   [
-    7,
-    17,
-    524.0
-   ],
-   [
-    7,
-    18,
-    677.0
-   ],
-   [
-    7,
-    19,
-    632.0
-   ],
-   [
-    7,
-    20,
-    579.0
-   ],
-   [
-    7,
-    21,
-    402.0
-   ],
-   [
-    7,
-    22,
-    283.0
-   ],
-   [
-    7,
-    23,
-    161.0
-   ],
    [
     1,
     0,
@@ -3293,129 +3202,129 @@
     6,
     23,
     185.0
-   ]
-  ],
-  "youtube": [
+   ],
    [
     7,
     0,
-    1246.0
+    130.0
    ],
    [
     7,
     1,
-    970.0
+    87.0
    ],
    [
     7,
     2,
-    1032.0
+    69.0
    ],
    [
     7,
     3,
-    1034.0
+    61.0
    ],
    [
     7,
     4,
-    1400.0
+    35.0
    ],
    [
     7,
     5,
-    1678.0
+    53.0
    ],
    [
     7,
     6,
-    2319.0
+    129.0
    ],
    [
     7,
     7,
-    2896.0
+    228.0
    ],
    [
     7,
     8,
-    3827.0
+    337.0
    ],
    [
     7,
     9,
-    3484.0
+    506.0
    ],
    [
     7,
     10,
-    4402.0
+    816.0
    ],
    [
     7,
     11,
-    3609.0
+    493.0
    ],
    [
     7,
     12,
-    3542.0
+    720.0
    ],
    [
     7,
     13,
-    3810.0
+    487.0
    ],
    [
     7,
     14,
-    3890.0
+    493.0
    ],
    [
     7,
     15,
-    4563.0
+    492.0
    ],
    [
     7,
     16,
-    5648.0
+    595.0
    ],
    [
     7,
     17,
-    5417.0
+    524.0
    ],
    [
     7,
     18,
-    5189.0
+    677.0
    ],
    [
     7,
     19,
-    4224.0
+    632.0
    ],
    [
     7,
     20,
-    3280.0
+    579.0
    ],
    [
     7,
     21,
-    2644.0
+    402.0
    ],
    [
     7,
     22,
-    2727.0
+    283.0
    ],
    [
     7,
     23,
-    1664.0
-   ],
+    161.0
+   ]
+  ],
+  "youtube": [
    [
     1,
     0,
@@ -4135,6 +4044,126 @@
     6,
     23,
     1394.0
+   ],
+   [
+    7,
+    0,
+    1246.0
+   ],
+   [
+    7,
+    1,
+    970.0
+   ],
+   [
+    7,
+    2,
+    1032.0
+   ],
+   [
+    7,
+    3,
+    1034.0
+   ],
+   [
+    7,
+    4,
+    1400.0
+   ],
+   [
+    7,
+    5,
+    1678.0
+   ],
+   [
+    7,
+    6,
+    2319.0
+   ],
+   [
+    7,
+    7,
+    2896.0
+   ],
+   [
+    7,
+    8,
+    3827.0
+   ],
+   [
+    7,
+    9,
+    3484.0
+   ],
+   [
+    7,
+    10,
+    4402.0
+   ],
+   [
+    7,
+    11,
+    3609.0
+   ],
+   [
+    7,
+    12,
+    3542.0
+   ],
+   [
+    7,
+    13,
+    3810.0
+   ],
+   [
+    7,
+    14,
+    3890.0
+   ],
+   [
+    7,
+    15,
+    4563.0
+   ],
+   [
+    7,
+    16,
+    5648.0
+   ],
+   [
+    7,
+    17,
+    5417.0
+   ],
+   [
+    7,
+    18,
+    5189.0
+   ],
+   [
+    7,
+    19,
+    4224.0
+   ],
+   [
+    7,
+    20,
+    3280.0
+   ],
+   [
+    7,
+    21,
+    2644.0
+   ],
+   [
+    7,
+    22,
+    2727.0
+   ],
+   [
+    7,
+    23,
+    1664.0
    ]
   ]
  }
