@@ -4,7 +4,7 @@
   "timezone": "Asia/Singapore",
   "as_of": "2026-11-29",
   "source": "Metricool",
-  "pulled_at": "2026-11-29T06:07:00+08:00",
+  "pulled_at": "2026-11-29T12:22:00+08:00",
   "data_url": "",
   "youtube_source": "Windsor.ai"
  },
@@ -483,8 +483,8 @@
    "date": "2026-11-26",
    "platform": "youtube",
    "followers_total": 9,
-   "views": 0,
-   "likes": 0,
+   "views": 441,
+   "likes": 11,
    "comments": 0,
    "shares": 0,
    "followers_gained": 0,
@@ -594,7 +594,7 @@
     "views": 16,
     "likes": 1,
     "comments": 0,
-    "shares": null
+    "shares": 0
    }
   },
   {
@@ -648,7 +648,7 @@
     "views": 104,
     "likes": 3,
     "comments": 0,
-    "shares": null
+    "shares": 0
    }
   },
   {
@@ -702,7 +702,7 @@
     "views": 46,
     "likes": 0,
     "comments": 0,
-    "shares": null
+    "shares": 0
    }
   },
   {
@@ -915,13 +915,13 @@
   {
    "key": "LH9imY900Xs",
    "platform": "youtube",
-   "published": "2026-11-28T13:10:50Z",
+   "published": "2026-11-28T21:10:00+08:00",
    "title": "Generations Story ✨ | Precious Jewellery Designs",
-   "url": "https://www.youtube.com/watch?v=LH9imY900Xs",
+   "url": "https://www.youtube.com/shorts/LH9imY900Xs",
    "thumb": "https://i.ytimg.com/vi/LH9imY900Xs/hqdefault.jpg",
    "views": 16,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "shares": null,
    "saves": null,
    "watch_seconds": null,
@@ -949,13 +949,13 @@
   {
    "key": "HEJN6qeXgIk",
    "platform": "youtube",
-   "published": "2026-11-27T07:33:48Z",
+   "published": "2026-11-27T15:33:00+08:00",
    "title": "Heart Ring in Gold ✨ | Precious Jewellery Designs",
-   "url": "https://www.youtube.com/watch?v=HEJN6qeXgIk",
+   "url": "https://www.youtube.com/shorts/HEJN6qeXgIk",
    "thumb": "https://i.ytimg.com/vi/HEJN6qeXgIk/hqdefault.jpg",
    "views": 104,
    "likes": 3,
-   "comments": 0,
+   "comments": null,
    "shares": null,
    "saves": null,
    "watch_seconds": null,
@@ -1000,13 +1000,13 @@
   {
    "key": "m9WySEU9D2o",
    "platform": "youtube",
-   "published": "2026-11-26T10:08:00Z",
+   "published": "2026-11-26T18:02:00+08:00",
    "title": "Pear Drop Pendant ✨ | Precious Jewellery Designs",
-   "url": "https://www.youtube.com/watch?v=m9WySEU9D2o",
+   "url": "https://www.youtube.com/shorts/m9WySEU9D2o",
    "thumb": "https://i.ytimg.com/vi/m9WySEU9D2o/hqdefault.jpg",
    "views": 46,
-   "likes": 0,
-   "comments": 0,
+   "likes": null,
+   "comments": null,
    "shares": null,
    "saves": null,
    "watch_seconds": null,
@@ -1049,6 +1049,23 @@
    "media": "https://static.metricool.com/planner/202611/8247679-file-9993542132721920084.mp4"
   },
   {
+   "key": "yswePmy1t9o",
+   "platform": "youtube",
+   "published": "2026-11-25T15:36:00+08:00",
+   "title": "Blue Flower Ring ✨ | Precious Jewellery Designs",
+   "url": "https://www.youtube.com/shorts/yswePmy1t9o",
+   "thumb": "https://i.ytimg.com/vi/yswePmy1t9o/hqdefault.jpg",
+   "views": 511,
+   "likes": 15,
+   "comments": null,
+   "shares": 1,
+   "saves": null,
+   "watch_seconds": 1020.0,
+   "avg_watch_seconds": 12.75,
+   "completion_rate": null,
+   "media": "https://static.metricool.com/planner/202611/8247679-file-14522259418541003857.mp4"
+  },
+  {
    "key": "DgJbqW6ClCJ",
    "platform": "instagram",
    "published": "2026-11-25T10:13:00+08:00",
@@ -1066,21 +1083,21 @@
    "media": "https://static.metricool.com/planner/202611/8247679-file-5442569300860847470.mp4"
   },
   {
-   "key": "yswePmy1t9o",
+   "key": "2EaMN62nqH8",
    "platform": "youtube",
-   "published": "2026-11-25T07:36:39Z",
-   "title": "Blue Flower Ring ✨ | Precious Jewellery Designs",
-   "url": "https://www.youtube.com/watch?v=yswePmy1t9o",
-   "thumb": "https://i.ytimg.com/vi/yswePmy1t9o/hqdefault.jpg",
-   "views": 511,
-   "likes": 15,
-   "comments": 0,
+   "published": "2026-11-25T10:13:00+08:00",
+   "title": "Leaf Halo Ring ✨ | Precious Jewellery Designs",
+   "url": "https://www.youtube.com/shorts/2EaMN62nqH8",
+   "thumb": "https://i.ytimg.com/vi/2EaMN62nqH8/hqdefault.jpg",
+   "views": 305,
+   "likes": 6,
+   "comments": null,
    "shares": 1,
    "saves": null,
-   "watch_seconds": 1020.0,
-   "avg_watch_seconds": 12.75,
+   "watch_seconds": 720.0,
+   "avg_watch_seconds": 15.6522,
    "completion_rate": null,
-   "media": "https://static.metricool.com/planner/202611/8247679-file-14522259418541003857.mp4"
+   "media": "https://static.metricool.com/planner/202611/8247679-file-11911696167300542856.mp4"
   },
   {
    "key": "7712009692406353153",
@@ -1098,23 +1115,6 @@
    "avg_watch_seconds": 3.2,
    "completion_rate": 0.0002070000022649765,
    "media": "https://static.metricool.com/planner/202611/8247679-file-15895185945668755199.mp4"
-  },
-  {
-   "key": "2EaMN62nqH8",
-   "platform": "youtube",
-   "published": "2026-11-25T02:13:44Z",
-   "title": "Leaf Halo Ring ✨ | Precious Jewellery Designs",
-   "url": "https://www.youtube.com/watch?v=2EaMN62nqH8",
-   "thumb": "https://i.ytimg.com/vi/2EaMN62nqH8/hqdefault.jpg",
-   "views": 305,
-   "likes": 6,
-   "comments": 0,
-   "shares": 1,
-   "saves": null,
-   "watch_seconds": 720.0,
-   "avg_watch_seconds": 15.6522,
-   "completion_rate": null,
-   "media": "https://static.metricool.com/planner/202611/8247679-file-11911696167300542856.mp4"
   },
   {
    "key": "7711926432980618517",
@@ -1151,6 +1151,23 @@
    "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4"
   },
   {
+   "key": "_F0h9Cy6pSA",
+   "platform": "youtube",
+   "published": "2026-11-23T15:22:00+08:00",
+   "title": "Floral Vine Ring 🌿 | Precious Jewellery Designs",
+   "url": "https://www.youtube.com/shorts/_F0h9Cy6pSA",
+   "thumb": "https://i.ytimg.com/vi/_F0h9Cy6pSA/hqdefault.jpg",
+   "views": 189,
+   "likes": 6,
+   "comments": null,
+   "shares": 1,
+   "saves": null,
+   "watch_seconds": 780.0,
+   "avg_watch_seconds": 16.5957,
+   "completion_rate": null,
+   "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4"
+  },
+  {
    "key": "7711266736175107336",
    "platform": "tiktok",
    "published": "2026-11-23T07:33:17Z",
@@ -1165,23 +1182,6 @@
    "watch_seconds": 1275.0,
    "avg_watch_seconds": 3.2,
    "completion_rate": 0.00021999999880790712,
-   "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4"
-  },
-  {
-   "key": "_F0h9Cy6pSA",
-   "platform": "youtube",
-   "published": "2026-11-23T07:22:39Z",
-   "title": "Floral Vine Ring 🌿 | Precious Jewellery Designs",
-   "url": "https://www.youtube.com/watch?v=_F0h9Cy6pSA",
-   "thumb": "https://i.ytimg.com/vi/_F0h9Cy6pSA/hqdefault.jpg",
-   "views": 189,
-   "likes": 6,
-   "comments": 0,
-   "shares": 1,
-   "saves": null,
-   "watch_seconds": 780.0,
-   "avg_watch_seconds": 16.5957,
-   "completion_rate": null,
    "media": "https://static.metricool.com/planner/202611/8247679-file-12558694310699675199.mp4"
   },
   {
