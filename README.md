@@ -1,9 +1,9 @@
 # PTC Social Dashboard
 
-Live overview of PTC uploads and channel performance on Instagram, TikTok and YouTube.
+Public overview of Precious Jewellery Designs' Instagram, TikTok and YouTube performance.
 
 View it at **https://pjd-creator.github.io/ptc-dashboard/**
 
-- `index.html` — the dashboard page
-- `data.json` — the numbers, refreshed every hour from Metricool
-- `scripts/build_data.py` — turns Metricool's answers into `data.json`
+- `index.html` — the dashboard page. It reads live numbers from the Precious Social Media Connector's public feed
+  (official Instagram, TikTok and YouTube APIs, refreshed every 6 hours). Nothing comes from Metricool.
+- `assets/` — logo and icons.
